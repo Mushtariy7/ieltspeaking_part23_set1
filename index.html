@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IELTS Speaking Practice | Part 2 & Part 3</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5ecff;
+padding:20px;
+color:#2d1457;
+overflow-x:hidden;
+}
+
+.top-bar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:18px;
+}
+
+.top-link{
+background:white;
+padding:10px 16px;
+border-radius:30px;
+font-size:13px;
+font-weight:bold;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+text-decoration:none;
+color:#7c3aed;
+}
+
+.container{
+max-width:720px;
+margin:auto;
+background:white;
+padding:22px;
+border-radius:28px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+.center{
+text-align:center;
+}
+
+.logo{
+font-size:58px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+color:#6d28d9;
+}
+
+.subtitle{
+font-size:22px;
+color:#666;
+margin-bottom:24px;
+}
+
+.badges{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:28px;
+}
+
+.badge{
+background:#f3e8ff;
+padding:10px 16px;
+border-radius:18px;
+font-weight:bold;
+color:#6d28d9;
+}
+
+.btn{
+background:linear-gradient(135deg,#7c3aed,#9333ea);
+border:none;
+padding:16px 28px;
+border-radius:18px;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(124,58,237,0.3);
+}
+
+.card{
+background:#faf7ff;
+border:2px solid #eee;
+padding:22px;
+border-radius:24px;
+margin-top:20px;
+}
+
+.card h2{
+font-size:36px;
+margin-bottom:14px;
+color:#6d28d9;
+}
+
+.instructions{
+font-size:21px;
+line-height:1.8;
+}
+
+.question{
+font-size:24px;
+line-height:1.6;
+margin-bottom:18px;
+font-weight:bold;
+}
+
+ul{
+margin-left:24px;
+}
+
+li{
+font-size:21px;
+margin-bottom:12px;
+}
+
+.timer{
+font-size:64px;
+font-weight:bold;
+text-align:center;
+margin:26px 0;
+color:#7c3aed;
+}
+
+.recording-wrapper{
+text-align:center;
+margin-top:20px;
+}
+
+.wave-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:6px;
+margin-bottom:16px;
+}
+
+.wave-bar{
+width:4px;
+height:18px;
+background:#b48cff;
+border-radius:30px;
+opacity:0.2;
+}
+
+.wave-active .wave-bar{
+animation:waveAnim 0.8s infinite ease-in-out;
+opacity:1;
+}
+
+@keyframes waveAnim{
+
+0%{
+height:12px;
+}
+
+50%{
+height:42px;
+}
+
+100%{
+height:12px;
+}
+
+}
+
+.mic{
+width:120px;
+height:120px;
+border-radius:50%;
+background:linear-gradient(135deg,#7c3aed,#9333ea);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:54px;
+color:white;
+cursor:pointer;
+box-shadow:0 10px 30px rgba(124,58,237,0.4);
+margin:0 14px;
+}
+
+.recording{
+background:linear-gradient(135deg,#ff4d6d,#d90429);
+}
+
+.tap-text{
+font-size:18px;
+font-weight:bold;
+color:#6d28d9;
+}
+
+textarea{
+width:100%;
+height:120px;
+border-radius:18px;
+border:2px solid #ddd;
+padding:18px;
+font-size:18px;
+margin-top:20px;
+resize:none;
+}
+
+audio{
+width:100%;
+margin-top:20px;
+}
+
+.question-number{
+font-size:18px;
+font-weight:bold;
+margin-bottom:14px;
+color:#7c3aed;
+}
+
+.review-box{
+background:#faf7ff;
+padding:18px;
+border-radius:22px;
+margin-top:20px;
+}
+
+.review-title{
+font-size:28px;
+font-weight:bold;
+margin-bottom:14px;
+color:#6d28d9;
+}
+
+.review-item{
+background:white;
+padding:14px;
+border-radius:14px;
+margin-bottom:12px;
+font-size:18px;
+line-height:1.5;
+}
+
+.small{
+font-size:17px;
+color:#666;
+margin-top:16px;
+}
+
+.finish-buttons{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap;
+margin-top:24px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+
+<a class="top-link" href="https://t.me/Lilya_MG" target="_blank">
+✈ @Lilya_MG
+</a>
+
+<a class="top-link">
+Mushtariy | Bintu Ma'ruf
+</a>
+
+</div>
+
+<!-- HOME -->
+
+<div class="container page active" id="homePage">
+
+<div class="center">
+
+<div class="logo">🎙️</div>
+
+<h1>IELTS Speaking Practice</h1>
+
+<div class="subtitle">
+Part 2 & Part 3
+</div>
+
+<div class="badges">
+
+<div class="badge">Set 1</div>
+<div class="badge">5 Topics</div>
+<div class="badge">Adaptive Questions</div>
+
+</div>
+
+<button class="btn" onclick="openIntro()">
+▶ Start Practice
+</button>
+
+<div class="small">
+Created by @Lilya_MG
+</div>
+
+</div>
+
+</div>
+
+<!-- INTRO -->
+
+<div class="container page" id="introPage">
+
+<div class="card">
+
+<h2>Part 2</h2>
+
+<div class="instructions">
+
+In this section, you will receive a cue card topic.
+
+<br><br>
+
+You will have one minute to prepare your ideas.
+
+<br><br>
+
+Tap the microphone to begin speaking.
+
+<br><br>
+
+After Part 2, you will continue to Part 3 discussion questions.
+
+</div>
+
+<div class="center" style="margin-top:30px;">
+
+<button class="btn" onclick="startPart2()">
+Start Part 2
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PART 2 -->
+
+<div class="container page" id="part2Page">
+
+<div class="card">
+
+<h2 id="cueTitle"></h2>
+
+<div class="question" id="cueQuestion"></div>
+
+<ul id="cueBullets"></ul>
+
+<div class="timer" id="part2Timer">
+01:00
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="recording-wrapper">
+
+<div class="wave-container" id="waveContainer">
+
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+
+<div class="mic" id="micButton" onclick="toggleRecording()">
+🎙️
+</div>
+
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+
+</div>
+
+<div class="tap-text">
+Tap Microphone to Speak
+</div>
+
+</div>
+
+<textarea placeholder="Write your ideas here..."></textarea>
+
+<audio controls id="audioPlayback"></audio>
+
+<div class="center" style="margin-top:25px;">
+
+<button class="btn" onclick="goToPart3Intro()">
+➡ Continue to Part 3
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PART 3 INTRO -->
+
+<div class="container page" id="part3Intro">
+
+<div class="card center">
+
+<h2>Part 3</h2>
+
+<div class="instructions">
+
+You will now discuss broader questions related to the previous topic.
+
+</div>
+
+<div style="margin-top:18px;" class="badge" id="topicBadge">
+Topic
+</div>
+
+<div style="margin-top:30px;">
+
+<button class="btn" onclick="startPart3()">
+Start Part 3
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PART 3 -->
+
+<div class="container page" id="part3Page">
+
+<h1 class="center" style="margin-bottom:20px;">
+IELTS Speaking Part 3
+</h1>
+
+<div class="card">
+
+<div class="question-number" id="questionCount">
+Question 1 / 5
+</div>
+
+<div class="question" id="part3Question"></div>
+
+<div class="timer" id="part3Timer">
+00:00
+</div>
+
+<div class="recording-wrapper">
+
+<div class="wave-container" id="waveContainer2">
+
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+
+<div class="mic" id="micButton2" onclick="toggleRecording2()">
+🎙️
+</div>
+
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+<div class="wave-bar"></div>
+
+</div>
+
+<div class="tap-text">
+Tap Microphone to Speak
+</div>
+
+</div>
+
+<textarea placeholder="Write your ideas or keywords here..."></textarea>
+
+<audio controls id="audioPlayback2"></audio>
+
+<div class="center" style="margin-top:25px;">
+
+<button class="btn" onclick="nextQuestion()">
+Next Question
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FINISH -->
+
+<div class="container page" id="finishPage">
+
+<div class="card center">
+
+<h2>
+🎉 Practice Completed
+</h2>
+
+<div class="small">
+Practice naturally. Avoid memorised answers.
+</div>
+
+<div class="finish-buttons">
+
+<button class="btn" onclick="restartPractice()">
+🔁 Practice Again
+</button>
+
+<button class="btn" onclick="showReview()">
+📚 Review Questions
+</button>
+
+</div>
+
+</div>
+
+<div id="reviewSection" style="display:none;">
+
+<div class="review-box">
+
+<div class="review-title">
+Part 2
+</div>
+
+<div class="review-item" id="reviewPart2"></div>
+
+<audio controls id="reviewAudio1"></audio>
+
+</div>
+
+<div class="review-box">
+
+<div class="review-title">
+Part 3
+</div>
+
+<div id="reviewPart3"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const topics = [
+
+{
+title:"Special Cake",
+question:"Describe a special cake you received",
+bullets:[
+"what kind of cake it was",
+"when you had it",
+"who you were with",
+"why it was special"
+],
+part3:[
+"What food do people eat on special occasions?",
+"What is the difference between special food in your country and other countries?",
+"Why do many people spend a lot of money on food on special days?",
+"What do you think of people using mobile phones during meals?",
+"Do you think it's good to communicate while eating with your family?"
+]
+},
+
+{
+title:"Tall Building",
+question:"Describe a tall building in your city that you like or dislike",
+bullets:[
+"where it is",
+"what it looks like",
+"what it is used for",
+"why you like or dislike it"
+],
+part3:[
+"What do you think buildings will be like in the future?",
+"Which do most people prefer, living in a bungalow or in a tall building?",
+"Why are taller and taller buildings being constructed nowadays?",
+"Do tall buildings change city culture?",
+"Should governments control city architecture?"
+]
+}
+
+];
+
+let currentTopic;
+let currentQuestion = 0;
+let previousTopicIndex = -1;
+
+let mediaRecorder;
+let audioChunks = [];
+let audioURL = "";
+
+let mediaRecorder2;
+let audioChunks2 = [];
+
+function showPage(id){
+
+document.querySelectorAll(".page").forEach(page=>{
+page.classList.remove("active");
+});
+
+document.getElementById(id).classList.add("active");
+
+}
+
+function speak(text){
+
+speechSynthesis.cancel();
+
+const speech = new SpeechSynthesisUtterance(text);
+
+speech.lang = "en-GB";
+
+speech.rate = 0.95;
+
+speechSynthesis.speak(speech);
+
+}
+
+function openIntro(){
+
+showPage("introPage");
+
+speak(
+"In this section, you will receive a cue card topic. You will have one minute to prepare your ideas."
+);
+
+}
+
+function getRandomTopic(){
+
+let randomIndex;
+
+do{
+
+randomIndex =
+Math.floor(Math.random()*topics.length);
+
+}while(randomIndex === previousTopicIndex);
+
+previousTopicIndex = randomIndex;
+
+return topics[randomIndex];
+
+}
+
+function startPart2(){
+
+currentTopic = getRandomTopic();
+
+document.getElementById("cueTitle").innerText =
+currentTopic.title;
+
+document.getElementById("cueQuestion").innerText =
+currentTopic.question;
+
+document.getElementById("cueBullets").innerHTML =
+currentTopic.bullets.map(item=>`<li>${item}</li>`).join("");
+
+showPage("part2Page");
+
+startPreparation();
+
+}
+
+let prepTime = 60;
+let prepInterval;
+
+function startPreparation(){
+
+prepTime = 60;
+
+document.getElementById("part2Timer").innerText =
+"01:00";
+
+clearInterval(prepInterval);
+
+prepInterval = setInterval(()=>{
+
+prepTime--;
+
+let min = String(Math.floor(prepTime/60)).padStart(2,"0");
+let sec = String(prepTime%60).padStart(2,"0");
+
+document.getElementById("part2Timer").innerText =
+`${min}:${sec}`;
+
+if(prepTime<=0){
+
+clearInterval(prepInterval);
+
+startPart2Speaking();
+
+}
+
+},1000);
+
+}
+
+let speakingTime = 120;
+let speakingInterval;
+
+function startPart2Speaking(){
+
+clearInterval(prepInterval);
+
+speakingTime = 120;
+
+clearInterval(speakingInterval);
+
+speakingInterval = setInterval(()=>{
+
+speakingTime--;
+
+let min = String(Math.floor(speakingTime/60)).padStart(2,"0");
+let sec = String(speakingTime%60).padStart(2,"0");
+
+document.getElementById("part2Timer").innerText =
+`${min}:${sec}`;
+
+if(speakingTime<=0){
+
+clearInterval(speakingInterval);
+
+goToPart3Intro();
+
+}
+
+},1000);
+
+}
+
+async function toggleRecording(){
+
+const mic = document.getElementById("micButton");
+const wave = document.getElementById("waveContainer");
+
+if(!mediaRecorder || mediaRecorder.state==="inactive"){
+
+const stream = await navigator.mediaDevices.getUserMedia({
+audio:true
+});
+
+mediaRecorder = new MediaRecorder(stream);
+
+audioChunks = [];
+
+mediaRecorder.ondataavailable = e=>{
+audioChunks.push(e.data);
+};
+
+mediaRecorder.onstop = ()=>{
+
+const blob = new Blob(audioChunks,{
+type:"audio/webm"
+});
+
+audioURL = URL.createObjectURL(blob);
+
+document.getElementById("audioPlayback").src =
+audioURL;
+
+document.getElementById("reviewAudio1").src =
+audioURL;
+
+};
+
+mediaRecorder.start();
+
+mic.classList.add("recording");
+wave.classList.add("wave-active");
+
+startPart2Speaking();
+
+}else{
+
+mediaRecorder.stop();
+
+mic.classList.remove("recording");
+wave.classList.remove("wave-active");
+
+}
+
+}
+
+function goToPart3Intro(){
+
+clearInterval(speakingInterval);
+
+document.getElementById("topicBadge").innerText =
+currentTopic.title;
+
+showPage("part3Intro");
+
+}
+
+function startPart3(){
+
+showPage("part3Page");
+
+currentQuestion = 0;
+
+loadQuestion();
+
+}
+
+function loadQuestion(){
+
+document.getElementById("questionCount").innerText =
+`Question ${currentQuestion+1} / ${currentTopic.part3.length}`;
+
+document.getElementById("part3Question").innerText =
+currentTopic.part3[currentQuestion];
+
+speak(currentTopic.part3[currentQuestion]);
+
+startPart3Timer();
+
+}
+
+let part3Time = 0;
+let part3Interval;
+
+function startPart3Timer(){
+
+clearInterval(part3Interval);
+
+part3Time = 0;
+
+document.getElementById("part3Timer").innerText =
+"00:00";
+
+part3Interval = setInterval(()=>{
+
+part3Time++;
+
+let sec = String(part3Time).padStart(2,"0");
+
+document.getElementById("part3Timer").innerText =
+`00:${sec}`;
+
+if(part3Time>=45){
+
+nextQuestion();
+
+}
+
+},1000);
+
+}
+
+async function toggleRecording2(){
+
+const mic = document.getElementById("micButton2");
+const wave = document.getElementById("waveContainer2");
+
+if(!mediaRecorder2 || mediaRecorder2.state==="inactive"){
+
+const stream = await navigator.mediaDevices.getUserMedia({
+audio:true
+});
+
+mediaRecorder2 = new MediaRecorder(stream);
+
+audioChunks2 = [];
+
+mediaRecorder2.ondataavailable = e=>{
+audioChunks2.push(e.data);
+};
+
+mediaRecorder2.onstop = ()=>{
+
+const blob = new Blob(audioChunks2,{
+type:"audio/webm"
+});
+
+const audioURL2 = URL.createObjectURL(blob);
+
+document.getElementById("audioPlayback2").src =
+audioURL2;
+
+};
+
+mediaRecorder2.start();
+
+mic.classList.add("recording");
+wave.classList.add("wave-active");
+
+}else{
+
+mediaRecorder2.stop();
+
+mic.classList.remove("recording");
+wave.classList.remove("wave-active");
+
+}
+
+}
+
+function nextQuestion(){
+
+clearInterval(part3Interval);
+
+currentQuestion++;
+
+if(currentQuestion >= currentTopic.part3.length){
+
+showPage("finishPage");
+
+return;
+
+}
+
+loadQuestion();
+
+}
+
+function restartPractice(){
+
+startPart2();
+
+}
+
+function showReview(){
+
+document.getElementById("reviewSection").style.display =
+"block";
+
+document.getElementById("reviewPart2").innerHTML =
+`
+<strong>${currentTopic.question}</strong>
+<br><br>
+• ${currentTopic.bullets.join("<br>• ")}
+`;
+
+document.getElementById("reviewPart3").innerHTML =
+currentTopic.part3.map(q=>`
+<div class="review-item">
+✅ ${q}
+</div>
+`).join("");
+
+}
+
+</script>
+
+</body>
+</html>
